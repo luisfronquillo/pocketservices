@@ -1,0 +1,7 @@
+curl --header "Content-Type: application/json" \
+  --request POST \
+  --data '{"email":"mimail@correo.com","password":"324324ea"}' \
+  http://127.0.0.1:5000/login
+
+
+  5000-idx-pocketservices-1745264060904.cluster-fnjdffmttjhy2qqdugh3yehhs2.cloudworkstations.dev
